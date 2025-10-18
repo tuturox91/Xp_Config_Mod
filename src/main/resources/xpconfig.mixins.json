@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "com.sniklz.xpconfig.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+      "AbstractFurnaceMixin",
+      "AdvancementMixin",
+      "BreedingMixin",
+      "XpBottleMixin",
+      "FishingMixin",
+      "VillagerMixin",
+      "WanderingTraderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
