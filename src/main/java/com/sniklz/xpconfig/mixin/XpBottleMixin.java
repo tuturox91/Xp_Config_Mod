@@ -13,9 +13,9 @@ public class XpBottleMixin {
             method = "onHit",
             at = @At(
                     value = "INVOKE",
-                    target = "Lnet/minecraft/world/entity/ExperienceOrb;award(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;I)V"
+                    target = "Lnet/minecraft/world/entity/ExperienceOrb;awardWithDirection(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;I)V"
             ),
-            index = 2
+            index = 3
     )
     private int modifyBottleXpAmount(int originalXp) {
         double multiplier = Config.BOTTLE_XP_MULTIPLIER.get();
